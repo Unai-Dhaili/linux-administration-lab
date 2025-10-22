@@ -50,6 +50,6 @@ A complete **technical report** available in both English and Spanish — featur
 ## Possible Next Steps
 
 - Extend lab with **Docker** and **Docker Compose**  
-- Integrate a monitoring stack (**Prometheus + Grafana**)  
+- Integrate a monitoring stack (**Prometheus**)  
 - Automate provisioning with **Ansible / Terraform**  
-- Integrate Azure as I will now get ready for the **Azure AZ-104** certifications  
+- Integrate Azure as I will now get ready for the **Azure AZ-104** certification  

@@ -40,7 +40,8 @@ It combines practical exercises, troubleshooting, and system hardening, with pro
 
 A complete **technical report** available in both English and Spanish — featuring step-by-step procedures, command outputs, screenshots, and troubleshooting records.
 
-📘 [Download PDF (English)](https://github.com/user-attachments/files/23047017/Technical.Project.LUC.pdf)
+📘 [Download PDF (English)](https://github.com/user-attachments/files/23091131/Technical.Project.LUC.pdf)
+
 
 📗 [Download PDF (Spanish)](https://github.com/user-attachments/files/23047153/Proyecto.Tecnico.LUC.pdf)
 
